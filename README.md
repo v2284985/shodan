@@ -100,7 +100,7 @@ python3 blacked.py --query nginx --csv
 
 ### 🧑‍💻 Developed By
 
-**Ved Kumar**
+**Vikas**
 ---
 
 ### ⚠️ Legal Disclaimer
